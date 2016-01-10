@@ -1,5 +1,4 @@
 
-### HTTP method
 (also often called “the verb”) tells the server what the clients wants to do with the requested page. The following methods are very common:
 
 ##### 1. GET
