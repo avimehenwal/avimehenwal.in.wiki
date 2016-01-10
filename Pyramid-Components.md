@@ -3,3 +3,9 @@ PasteDeploy is a library used by Pyramid which makes it possible to configure WS
 
 #### Waitress
 Waitress is meant to be a production-quality pure-Python WSGI server with very acceptable performance
+
+#### Pyramid Command-Line
+- pcreate
+- pserve
+- proutes
+- ptweens
