@@ -4,7 +4,8 @@
 3. Connect Me Details
 4. Projects/ Work Portfolio
 
-Use `easy_install` for Pyramid and not `pip`.
+- Use `easy_install` for Pyramid and not `pip`.
+- `Waitress` is meant to be a production-quality pure-Python WSGI server with very acceptable performance
 ```
 pip install "pyshop[waitress]"
 ```
