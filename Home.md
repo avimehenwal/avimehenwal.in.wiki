@@ -5,7 +5,7 @@
 4. Projects/ Work Portfolio
 
 - Use `easy_install` for Pyramid and not `pip`.
-- `Waitress` is meant to be a production-quality pure-Python WSGI server with very acceptable performance
+
 ```
 pip install "pyshop[waitress]"
 kill -9 $(lsof -i :6543 | awk '{print $2}' | tail -1)
