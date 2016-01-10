@@ -9,3 +9,5 @@ Waitress is meant to be a production-quality pure-Python WSGI server with very a
 - pserve
 - proutes
 - ptweens
+- $VENV/bin/pdistreport
+
