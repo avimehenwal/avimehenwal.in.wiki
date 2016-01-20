@@ -2,12 +2,15 @@
 PasteDeploy is a library used by Pyramid which makes it possible to configure WSGI components together declaratively within an .ini file. It was developed by Ian Bicking.
 
 #### Waitress
-Waitress is meant to be a production-quality pure-Python WSGI server with very acceptable performance. Used py pserve on default in [server:main] config.
+Waitress (WSGI server) is meant to be a production-quality pure-Python WSGI server with very acceptable performance. Used py pserve on default in [server:main] config.
+For production systems, Apache can serve python application `mod_wsgi` and `Green Unicorn`
 
-#### Pyramid P* Scripts
-- pcreate
-- pserve
-- proutes
-- ptweens
-- $VENV/bin/pdistreport
+|Pyramid P* Scripts | description |
+|-------------------|-------------|
+|pcreate  ||
+|pserve   | calls PasteDeploy to read ini file and start waitress |
+|proutes  ||
+| pviews  ||
+|ptweens  ||
+|$VENV/bin/pdistreport||
 
