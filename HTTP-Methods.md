@@ -5,8 +5,12 @@
 The browser tells the server to just get the information stored on that page and send it. This is probably the most common method.
 ##### 2. POST Create
 The browser tells the server that it wants to post some new information to that URL and that the server must ensure the data is stored and only stored once. This is how HTML forms usually transmit data to the server.
+- POST is non-idempotent.
+- Used when url is not known but url-factory is known.
 ##### 3. PUT Update
 Similar to POST but the server might trigger the store procedure multiple times by overwriting the old values more than once. Now you might be asking why this is useful, but there are some good reasons to do it this way. Consider that the connection is lost during transmission: in this situation a system between the browser and the server might receive the request safely a second time without breaking things. With POST that would not be possible because it must only be triggered once.
+- PUT is `idempotent`. implies putting a resource completely replacing whatever is available at the given URL with a different thing.
+- By this argument, PUT is for creating when you know the URL of the thing you will create
 ##### 4. DELETE Remove
 Remove the information at the given location.
 ##### 5. OPTIONS
