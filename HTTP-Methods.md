@@ -1,5 +1,5 @@
 
-(also often called “the verb”) tells the server what the clients wants to do with the requested page. The following methods are very common:
+(also often called “the verb”) tells the server what the clients wants to do with the requested page. The following methods are very common: [Http Codes details](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html)
 
 ##### 1. GET Read
 The browser tells the server to just get the information stored on that page and send it. This is probably the most common method.
