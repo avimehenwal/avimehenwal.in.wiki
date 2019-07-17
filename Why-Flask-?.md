@@ -11,7 +11,7 @@
 
 # Flask Basics
 
-1. Harcoaded URLs with **@app.route()** decorator
+1. Harcoaded URLs with `@app.route()` decorator
 2. URLs with parameters/querystring and validation with datatype **@app.route('/post/<int:post_id>')**
 3. Generate urls via **url_for()**
 4. Static File serving via **/static** directory **url_for('static', filename='style.css')**
